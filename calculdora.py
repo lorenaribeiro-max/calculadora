@@ -1,6 +1,8 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
-
+"""
+quero ir embora. fazendo um merge
+"""
 
 # Importações
 import datetime
