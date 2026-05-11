@@ -1,6 +1,9 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
 
+"""
+exemplo atividade merge com conflito
+"""
 
 # Importações
 import datetime
