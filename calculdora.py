@@ -1,7 +1,13 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
+<<<<<<< HEAD
 """
 quero ir embora. fazendo um merge
+=======
+
+"""
+exemplo atividade merge com conflito
+>>>>>>> feature/lolodeles
 """
 
 # Importações
